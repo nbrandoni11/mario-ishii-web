@@ -1,5 +1,5 @@
 // Shared deterministic editorial rules. No models, credentials or private analyses.
-export const VERSION = '2026-11-29.1';
+export const VERSION = '2026-11-29.2';
 export const SOURCES = Object.freeze({
   'josecpaz.gob.ar': ['Municipalidad de José C. Paz', 3],
   'senado-ba.gov.ar': ['Senado de la Provincia de Buenos Aires', 3],
@@ -101,16 +101,28 @@ export async function publicId(url) {
 export function isExcluded(item,c) {
   return c.excludedIds.includes(item.id)||c.excludedUrls.some(u=>sourceUrl(u)?.replace(/\/$/,'')===item.url.replace(/\/$/,''))||c.excludedTerms.some(s=>s.trim()&&normal(item.title+' '+item.summary).includes(normal(s)));
 }
+export function topicsFor(text,primary) {
+  const n=normal(text),topics=new Set([primary]);
+  if(/educaci|escuela|universitari|aprendizaje|biblioteca|unesco/.test(n))topics.add('educacion');
+  if(/salud|hospital|sanitari|oftalm|anteojos|oncologi/.test(n))topics.add('salud');
+  if(/infraestructura|vivienda|escritura|paviment|hidraulic|obra publica|construccion/.test(n))topics.add('infraestructura');
+  if(/programa|servicio|unidad de gestion|colonia municipal/.test(n))topics.add('programas');
+  // International scope must describe the event, not merely an official's UNESCO title.
+  if(/china|wuhan|hubei|xiangyang|shanghai|paraguay|peru|miraflores|espana|barcelona|mexico|republica dominicana|santo domingo|vaticano|hermanamiento|cooperacion internacional|red de ciudades del aprendizaje de latinoamerica|foro de ciudades del aprendizaje de latinoamerica|foro.{0,240}latinoamerica/.test(n))topics.add('internacional');
+  return [...topics].filter(k=>CATEGORIES[k]);
+}
 export function applyControls(items,c) {
   validateControls(c);
   return items.filter(i=>!isExcluded(i,c)).map(i=>{
-    const v=c.overrides[i.id]; if(!v)return i;
-    const out={...i};
-    for(const k of ['title','summary'])if(typeof v[k]==='string'&&v[k].trim())out[k]=plain(v[k]).slice(0,k==='title'?200:320);
-    if(v.translations?.en?.title && v.translations?.en?.summary)out.translations={en:{title:plain(v.translations.en.title).slice(0,200),summary:plain(v.translations.en.summary).slice(0,320)}};
-    // Images must be local, explicitly approved and carry a licence/permission record.
-    if(v.image?.permission && /^assets\/activity\/[a-zA-Z0-9_-]+\.(webp|jpg|png)$/.test(v.image.src||'') && v.image.alt && v.image.credit)out.image={src:v.image.src,alt:plain(v.image.alt),credit:plain(v.image.credit)};
-    else delete out.image;
+    const v=c.overrides[i.id],out={...i};
+    if(v){
+      for(const k of ['title','summary'])if(typeof v[k]==='string'&&v[k].trim())out[k]=plain(v[k]).slice(0,k==='title'?200:320);
+      if(v.translations?.en?.title && v.translations?.en?.summary)out.translations={en:{title:plain(v.translations.en.title).slice(0,200),summary:plain(v.translations.en.summary).slice(0,320)}};
+      if(v.topics!==undefined){if(!Array.isArray(v.topics)||!v.topics.length||v.topics.some(k=>!CATEGORIES[k]))throw Error('Invalid topic override');out.topics=[...new Set([out.category,...v.topics])];}
+      if(v.image?.permission && /^assets\/activity\/[a-zA-Z0-9_-]+\.(webp|jpg|png)$/.test(v.image.src||'') && v.image.alt && v.image.credit)out.image={src:v.image.src,alt:plain(v.image.alt),credit:plain(v.image.credit)};
+      else delete out.image;
+    }
+    if(!v?.topics)out.topics=[...new Set([...(out.topics||[]),...topicsFor(out.title+' '+out.summary,out.category)])];
     return out;
   });
 }
@@ -144,8 +156,9 @@ export function validateFeed(feed) {
   if(!feed||feed.schemaVersion!==1||!Array.isArray(feed.items)||feed.items.length>10000||!Number.isFinite(Date.parse(feed.updatedAt)))throw Error('Invalid feed');
   const ids=new Set();
   for(const i of feed.items){
-    const allowed=['id','title','summary','date','category','stage','source','url','language','translations','image'];
+    const allowed=['id','title','summary','date','category','topics','stage','source','url','language','translations','image'];
     if(Object.keys(i).some(k=>!allowed.includes(k))||!/^act-[a-f0-9]{20}$/.test(i.id)||ids.has(i.id)||!sourceUrl(i.url)||!CATEGORIES[i.category]||!STAGES[i.stage]||!Number.isFinite(Date.parse(i.date))||i.language!=='es')throw Error('Unsafe item');
+    if(i.topics!==undefined&&(!Array.isArray(i.topics)||!i.topics.length||i.topics.length>Object.keys(CATEGORIES).length||i.topics.some(k=>!CATEGORIES[k])||new Set(i.topics).size!==i.topics.length||!i.topics.includes(i.category)))throw Error('Unsafe topics');
     for(const [k,max] of [['title',220],['summary',340],['source',90]])if(typeof i[k]!=='string'||!i[k].trim()||i[k].length>max||/[<>]/.test(i[k]))throw Error('Unsafe text');
     if(i.translations)for(const [k,max] of [['title',220],['summary',340]])if(typeof i.translations.en?.[k]!=='string'||i.translations.en[k].length>max||/[<>]/.test(i.translations.en[k]))throw Error('Unsafe translation');
     if(i.image&&(!/^assets\/activity\/[\w-]+\.(webp|jpg|png)$/.test(i.image.src)||!i.image.alt||!i.image.credit))throw Error('Unsafe image');
