@@ -115,4 +115,41 @@ Accesibilidad: títulos semánticos, fechas `<time>`, lista de artículos, selec
 
 ## Estado de entrega
 
-El registro de pruebas, ejecución autenticada y publicación se completa en la sección de verificación al finalizar el despliegue. Capturas reales de escritorio y móvil acompañan la entrega ejecutiva.
+**Publicado y operativo.** La URL pública y el destino del QR permanecen exactamente iguales.
+
+### Registro de verificación · 29/11/2026
+
+| Verificación | Resultado |
+|---|---|
+| Respaldo remoto del sitio anterior | Rama `backup/pre-actividad-2026-11-29`, commit `3563288` |
+| Exportación desde JCP autenticada con OIDC | Correcta; diez publicaciones válidas; sin cambios innecesarios al JSON |
+| Workflow completo con despliegue Pages | [Ejecución 46306374126](https://github.com/nbrandoni11/mario-ishii-web/actions/runs/46306374126), éxito, 42 segundos |
+| Programación | Habilitada a las 09:47 y 12:47 de Argentina; próxima ejecución a cargo de GitHub |
+| Motor editorial y publicación aislada | 20 pruebas aprobadas localmente |
+| Incorporación, falla de origen y retiradas | Probadas en directorios temporales con transportes simulados; sin retirar noticias de producción |
+| Petición anónima al exportador | HTTP 401, sin datos |
+| Portada | Tres artículos verificados |
+| Historial | Diez artículos con sus enlaces originales y filtro por tema |
+| Idiomas | ES/EN verificados, con traducciones revisadas para las diez piezas iniciales |
+| Móvil | Anchos de marco 320 y 390 px; contenido sin desborde horizontal en 305 y 375 px útiles |
+| Tablet y escritorio | 820 px y ventana de escritorio; navegación y contenido sin desborde observado |
+| Galerías originales | Navegación de Salud comprobada: contador 01/03 a 02/03 |
+| Contenido previo | Fotografías, `content.js` y `style.css` idénticos al respaldo |
+| Accesibilidad visual | Contraste calculado 5,02:1 a 9,92:1 de los colores nuevos contra fondo claro de referencia |
+| Recursos nuevos | JS 6.314 B, CSS 4.605 B, JSON inicial 8.821 B; total gzip calculado 6.897 B |
+
+La primera ejecución encontró una referencia inválida de `deploy-pages`; se corrigió con la versión fijada verificada `d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e` y se comprobó el despliegue completo posterior. No queda ese error activo.
+
+Los cinco escenarios de publicación aislada ejercitan el programa real `activity-pipeline.mjs`: incorporación de artículo válido, conservación tras tres errores HTTP, rechazo de campos privados, retirada durante una falla y pausa sin solicitudes. La autenticación y el despliegue de producción se comprobaron mediante el workflow real. No se simularon fallos ni se retiraron notas reales en la web pública.
+
+### Capturas reales de la web publicada
+
+Escritorio, con la nueva sección integrada después de Trayectoria y gestión:
+
+Captura de escritorio adjunta a la entrega.
+
+Historial móvil, capturado desde la URL pública en un marco de 390 px:
+
+Captura móvil adjunta a la entrega.
+
+Las capturas son registros reales del navegador, no imágenes generadas ni propuestas gráficas.
