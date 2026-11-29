@@ -92,4 +92,4 @@ jobs:
     steps:
       - name: Deploy without changing the QR URL
         id: deployment
-        uses: actions/deploy-pages@decdde0ac072f6dda7c32aaa0ba791f6a8c3cdda # v4.0.5
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4.0.5
