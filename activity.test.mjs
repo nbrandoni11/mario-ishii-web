@@ -19,3 +19,33 @@ test('corrections and bilingual text work without models',async()=>{const {items
 test('pause freezes additions but still honors withdrawals',async()=>{const {items}=await selectActivity([row()],controls(),now);assert.equal(mergeFeed(feed([]),feed(items),{...controls(),paused:true},now).items.length,0);assert.equal(mergeFeed(feed(items),feed(items),{...controls(),paused:true,excludedIds:[items[0].id]},now).items.length,0)});
 test('rejects malformed export, private fields and injected markup',async()=>{const {items}=await selectActivity([row()],controls(),now);assert.throws(()=>validateFeed(feed([{...items[0],secret:'leak'}])));assert.throws(()=>validateFeed(feed([{...items[0],title:'<script>test</script>'}])));assert.throws(()=>validateControls({}));assert.throws(()=>validateFeed({items:[]}))});
 test('stable IDs, tracking removal and distinct dates',async()=>{assert.equal(sourceUrl('https://informenorte.com.ar/x/?utm_source=a'),'https://informenorte.com.ar/x/');assert.equal(await publicId('https://informenorte.com.ar/x/'),await publicId('https://informenorte.com.ar/x'))});
+
+// End-to-end publisher checks in disposable directories; production is never edited.
+import {mkdtemp,readFile,writeFile,cp,rm} from 'node:fs/promises';
+import {tmpdir} from 'node:os';import {join} from 'node:path';import {spawnSync} from 'node:child_process';
+async function pipelineCase(previous,exported,config,{fail=false,paused=false}={}){
+ const dir=await mkdtemp(join(tmpdir(),'ishii-activity-test-'));
+ try{
+  for(const name of ['activity-rules.mjs','activity-pipeline.mjs'])await cp(new URL(name,import.meta.url),join(dir,name));
+  await writeFile(join(dir,'activity.json'),JSON.stringify(previous));
+  await writeFile(join(dir,'activity-controls.json'),JSON.stringify(config));
+  await writeFile(join(dir,'export.json'),JSON.stringify(exported));
+  await writeFile(join(dir,'harness.mjs'),`import {readFileSync} from 'node:fs';
+process.env.ACTIONS_ID_TOKEN_REQUEST_URL='https://example.test/oidc';
+process.env.ACTIONS_ID_TOKEN_REQUEST_TOKEN='test-fixture-no-credentials';
+delete process.env.GITHUB_STEP_SUMMARY;
+globalThis.fetch=async url=>{
+ if(${paused})throw Error('Paused publisher must not fetch');
+ if(String(url).startsWith('https://example.test/oidc'))return new Response(JSON.stringify({value:'test-fixture-no-credentials'}));
+ return ${fail}?new Response('unavailable',{status:503}):new Response(readFileSync('export.json','utf8'));
+};
+await import('./activity-pipeline.mjs');`);
+  const run=spawnSync(process.execPath,['harness.mjs'],{cwd:dir,encoding:'utf8',timeout:15000});
+  return {status:run.status,output:run.stdout,error:run.stderr,feed:JSON.parse(await readFile(join(dir,'activity.json'),'utf8'))};
+ }finally{await rm(dir,{recursive:true,force:true});}
+}
+test('publisher writes a valid new item atomically in an isolated copy',async()=>{const {items}=await selectActivity([row()],controls(),now);const result=await pipelineCase(feed([]),feed(items),controls());assert.equal(result.status,0);assert.equal(result.feed.items.length,1);assert.match(result.output,/"changed":true/)});
+test('publisher preserves exact snapshot after upstream retries fail',async()=>{const {items}=await selectActivity([row()],controls(),now);const previous=feed(items),result=await pipelineCase(previous,feed([]),controls(),{fail:true});assert.equal(result.status,1);assert.deepEqual(result.feed,previous)});
+test('publisher blocks private fields from an upstream response',async()=>{const {items}=await selectActivity([row()],controls(),now);const result=await pipelineCase(feed([]),feed([{...items[0],private_analysis:'MUST_NOT_PUBLISH'}]),controls());assert.equal(result.status,1);assert.equal(result.feed.items.length,0);assert.ok(!JSON.stringify(result.feed).includes('MUST_NOT_PUBLISH'))});
+test('publisher applies an editorial withdrawal even during source failure',async()=>{const {items}=await selectActivity([row()],controls(),now);const c={...controls(),excludedIds:[items[0].id]},result=await pipelineCase(feed(items),feed([]),c,{fail:true});assert.equal(result.status,1);assert.equal(result.feed.items.length,0)});
+test('paused publisher makes no upstream requests',async()=>{const {items}=await selectActivity([row()],controls(),now);const result=await pipelineCase(feed(items),feed([]),{...controls(),paused:true},{paused:true});assert.equal(result.status,0);assert.deepEqual(result.feed,feed(items))});
