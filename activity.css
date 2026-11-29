@@ -34,3 +34,9 @@
 @media(prefers-reduced-motion:no-preference){.activity-entry a{transition:color .15s}.activity-entry a:hover{color:#147397}}
 
 .management-group+.management-group{margin-top:2.5rem}
+
+@media(max-width:760px){
+ .activity-preview{order:5}
+ .quick-actions .activity-shortcut{display:none}
+ .quick-actions{grid-template-columns:minmax(0,1fr)}
+}
