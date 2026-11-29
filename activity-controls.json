@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "paused": false,
+  "excludedIds": [],
+  "excludedUrls": [],
+  "excludedTerms": [],
+  "overrides": {
+    "act-f218bcb416cb30388327": {
+      "title": "Apertura del cuarto Centro de la Niñez y Primera Infancia",
+      "summary": "Ishii acompañó la inauguración del centro “Rita Sánchez”, en Rincón de Tortuguitas. El establecimiento municipal ofrece atención infantil gratuita y doble jornada.",
+      "translations": {
+        "en": {
+          "title": "Fourth early childhood centre opens",
+          "summary": "Ishii attended the opening of the municipal Rita Sánchez centre in Rincón de Tortuguitas, which provides free childcare with an extended daily schedule."
+        }
+      }
+    },
+    "act-d86e01b0ba7ced1c0ed9": {
+      "title": "Firma de escrituras para 154 familias de José C. Paz",
+      "summary": "En el Teatro Municipal se realizó una jornada de regularización dominial. Mario Ishii se acercó para acompañar a las familias que firmaron las escrituras de sus hogares.",
+      "translations": {
+        "en": {
+          "title": "Property deeds signed by 154 families in José C. Paz",
+          "summary": "Families signed deeds for their homes at the Municipal Theatre. Mario Ishii visited the venue to accompany the families taking part."
+        }
+      }
+    },
+    "act-6d3442a532a4667abda2": {
+      "title": "Reelección en la Red de Ciudades del Aprendizaje de Latinoamérica",
+      "summary": "Informe Norte informó la reelección de Mario Ishii como vicepresidente de la red, durante el IV Foro de Ciudades del Aprendizaje de Latinoamérica, en Córdoba.",
+      "translations": {
+        "en": {
+          "title": "Re-elected to the Latin American Learning Cities Network",
+          "summary": "Informe Norte reported that Mario Ishii was re-elected vice president of the network during the fourth Latin American Learning Cities Forum in Córdoba."
+        }
+      }
+    },
+    "act-fc412cce1c1094dd03df": {
+      "title": "Participación en el IV Foro de Ciudades del Aprendizaje",
+      "summary": "La delegación de José C. Paz, encabezada por Mario Ishii, participó del foro realizado en Córdoba, con autoridades y referentes de ciudades de Latinoamérica.",
+      "translations": {
+        "en": {
+          "title": "Participation in the fourth Learning Cities Forum",
+          "summary": "A delegation from José C. Paz, led by Mario Ishii, took part in the forum in Córdoba alongside representatives of Latin American cities."
+        }
+      }
+    },
+    "act-416e0a284cb440208ca0": {
+      "title": "Lanzamiento de “Visión para Latinoamérica”",
+      "summary": "José C. Paz presentó el programa junto al Grupo Hospitalario Oftalmológico HE, de China. La actividad incluyó una jornada de salud visual escolar y contó con la participación de Mario Ishii.",
+      "translations": {
+        "en": {
+          "title": "Visión para Latinoamérica program launched",
+          "summary": "José C. Paz presented the program with China’s HE Eye Hospital Group. The launch included school eye screenings and was attended by Mario Ishii."
+        }
+      }
+    },
+    "act-319fba30131c4de65348": {
+      "title": "Expo FinEs: muestra de trabajos de estudiantes",
+      "summary": "Mario Ishii acompañó la Expo FinEs 2026 en el Mercado Concentrador. Estudiantes de distintas sedes presentaron trabajos realizados durante el año.",
+      "translations": {
+        "en": {
+          "title": "Expo FinEs student exhibition",
+          "summary": "Mario Ishii attended Expo FinEs 2026 at the Mercado Concentrador, where students from different centres exhibited work completed during the year."
+        }
+      }
+    },
+    "act-cf51f9d774b8276dbc39": {
+      "title": "Tercera edición del Festival Ciudad del Aprendizaje",
+      "summary": "El municipio realizó una nueva edición del festival en José C. Paz, con actividades vinculadas al aprendizaje y la participación de la comunidad.",
+      "translations": {
+        "en": {
+          "title": "Third Learning City Festival",
+          "summary": "The municipality held another edition of the festival in José C. Paz, with learning activities and community participation."
+        }
+      }
+    },
+    "act-bf7a54d5b28510c70ef6": {
+      "title": "Encuentro comunitario en el Polideportivo Municipal",
+      "summary": "Mario Ishii participó del encuentro junto a Leda Bergonzi en el Polideportivo Municipal de José C. Paz.",
+      "translations": {
+        "en": {
+          "title": "Community gathering at the Municipal Sports Centre",
+          "summary": "Mario Ishii took part in a gathering with Leda Bergonzi at the Municipal Sports Centre in José C. Paz."
+        }
+      }
+    },
+    "act-5759f0b5e57de03d242a": {
+      "title": "25 años del Hospital Municipal de Zoonosis",
+      "summary": "Mario Ishii participó del acto por el aniversario del hospital veterinario municipal “Dr. Víctor Guido”, junto a autoridades y trabajadores de la institución.",
+      "translations": {
+        "en": {
+          "title": "Municipal veterinary hospital marks 25 years",
+          "summary": "Mario Ishii took part in the anniversary ceremony at the Dr. Víctor Guido municipal veterinary hospital, alongside local authorities and staff."
+        }
+      }
+    },
+    "act-3fe686711a547caf7298": {
+      "title": "Cuarta edición de la Maratón Inclusiva",
+      "summary": "La jornada reunió a estudiantes de escuelas de educación especial de José C. Paz y contó con el acompañamiento de Mario Ishii.",
+      "translations": {
+        "en": {
+          "title": "Fourth Inclusive Marathon",
+          "summary": "The event brought together students from special education schools in José C. Paz and was attended by Mario Ishii."
+        }
+      }
+    }
+  }
+}
