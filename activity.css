@@ -40,3 +40,8 @@
  .quick-actions .activity-shortcut{display:none}
  .quick-actions{grid-template-columns:minmax(0,1fr)}
 }
+
+.activity-filter{flex-wrap:wrap;gap:1rem 2rem;margin-bottom:1rem}
+.activity-filter-field{display:flex;align-items:center;gap:.8rem;min-width:0}
+.activity-results{color:#607686;font-size:1rem;margin:0 0 1.5rem}
+@media(max-width:760px){.activity-filter{display:grid;grid-template-columns:minmax(0,1fr);gap:.8rem}.activity-filter-field{display:grid;grid-template-columns:2.6rem minmax(0,1fr);gap:.6rem}.activity-filter-field select{width:100%}.activity-category{line-height:1.5}}
