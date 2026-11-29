@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T20:04:42.978Z",
+  "updatedAt": "2026-11-29T23:00:09.351Z",
   "items": [
     {
       "id": "act-f218bcb416cb30388327",
@@ -17,7 +17,10 @@
           "title": "Fourth early childhood centre opens",
           "summary": "Ishii attended the opening of the municipal Rita Sánchez centre in Rincón de Tortuguitas, which provides free childcare with an extended daily schedule."
         }
-      }
+      },
+      "topics": [
+        "educacion"
+      ]
     },
     {
       "id": "act-d86e01b0ba7ced1c0ed9",
@@ -34,7 +37,10 @@
           "title": "Property deeds signed by 154 families in José C. Paz",
           "summary": "Families signed deeds for their homes at the Municipal Theatre. Mario Ishii visited the venue to accompany the families taking part."
         }
-      }
+      },
+      "topics": [
+        "infraestructura"
+      ]
     },
     {
       "id": "act-6d3442a532a4667abda2",
@@ -51,7 +57,11 @@
           "title": "Re-elected to the Latin American Learning Cities Network",
           "summary": "Informe Norte reported that Mario Ishii was re-elected vice president of the network during the fourth Latin American Learning Cities Forum in Córdoba."
         }
-      }
+      },
+      "topics": [
+        "educacion",
+        "internacional"
+      ]
     },
     {
       "id": "act-fc412cce1c1094dd03df",
@@ -68,7 +78,11 @@
           "title": "Participation in the fourth Learning Cities Forum",
           "summary": "A delegation from José C. Paz, led by Mario Ishii, took part in the forum in Córdoba alongside representatives of Latin American cities."
         }
-      }
+      },
+      "topics": [
+        "educacion",
+        "internacional"
+      ]
     },
     {
       "id": "act-416e0a284cb440208ca0",
@@ -85,7 +99,12 @@
           "title": "Visión para Latinoamérica program launched",
           "summary": "José C. Paz presented the program with China’s HE Eye Hospital Group. The launch included school eye screenings and was attended by Mario Ishii."
         }
-      }
+      },
+      "topics": [
+        "salud",
+        "programas",
+        "internacional"
+      ]
     },
     {
       "id": "act-319fba30131c4de65348",
@@ -102,7 +121,10 @@
           "title": "Expo FinEs student exhibition",
           "summary": "Mario Ishii attended Expo FinEs 2026 at the Mercado Concentrador, where students from different centres exhibited work completed during the year."
         }
-      }
+      },
+      "topics": [
+        "educacion"
+      ]
     },
     {
       "id": "act-cf51f9d774b8276dbc39",
@@ -119,7 +141,10 @@
           "title": "Third Learning City Festival",
           "summary": "The municipality held another edition of the festival in José C. Paz, with learning activities and community participation."
         }
-      }
+      },
+      "topics": [
+        "educacion"
+      ]
     },
     {
       "id": "act-bf7a54d5b28510c70ef6",
@@ -136,7 +161,10 @@
           "title": "Community gathering at the Municipal Sports Centre",
           "summary": "Mario Ishii took part in a gathering with Leda Bergonzi at the Municipal Sports Centre in José C. Paz."
         }
-      }
+      },
+      "topics": [
+        "institucional"
+      ]
     },
     {
       "id": "act-5759f0b5e57de03d242a",
@@ -153,7 +181,10 @@
           "title": "Municipal veterinary hospital marks 25 years",
           "summary": "Mario Ishii took part in the anniversary ceremony at the Dr. Víctor Guido municipal veterinary hospital, alongside local authorities and staff."
         }
-      }
+      },
+      "topics": [
+        "salud"
+      ]
     },
     {
       "id": "act-3fe686711a547caf7298",
@@ -169,6 +200,435 @@
         "en": {
           "title": "Fourth Inclusive Marathon",
           "summary": "The event brought together students from special education schools in José C. Paz and was attended by Mario Ishii."
+        }
+      },
+      "topics": [
+        "educacion"
+      ]
+    },
+    {
+      "id": "act-95abfb8d500647d2096a",
+      "title": "Entrega de las Llaves de la Ciudad de Miraflores",
+      "summary": "Mario Ishii recibió las Llaves de la Ciudad de Miraflores, Perú, de manos del alcalde Carlos Canales, en reconocimiento a su trayectoria y sus políticas educativas.",
+      "date": "2025-11-28T15:00:00.000Z",
+      "category": "internacional",
+      "topics": [
+        "internacional",
+        "educacion",
+        "institucional"
+      ],
+      "stage": "realizado",
+      "source": "Municipalidad de José C. Paz",
+      "url": "https://josecpaz.gob.ar/el-intendente-mario-ishii-distinguido-en-miraflores-peru-con-la-llave-de-la-ciudad/",
+      "language": "es",
+      "translations": {
+        "en": {
+          "title": "Keys to the City of Miraflores",
+          "summary": "Mario Ishii received the Keys to the City of Miraflores, Peru, from Mayor Carlos Canales in recognition of his public service and educational policies."
+        }
+      }
+    },
+    {
+      "id": "act-2bf65896ffa3df62e416",
+      "title": "Exposición sobre educación para la paz en Santo Domingo",
+      "summary": "Ishii participó como orador en el encuentro regional de UNESCO en Santo Domingo, República Dominicana. Compartió experiencias educativas de José C. Paz en una mesa sobre educación transformadora.",
+      "date": "2025-11-13T15:00:00.000Z",
+      "category": "educacion",
+      "topics": [
+        "educacion",
+        "internacional",
+        "institucional"
+      ],
+      "stage": "realizado",
+      "source": "Municipalidad de José C. Paz",
+      "url": "https://josecpaz.gob.ar/mario-ishii-diserto-sobre-educacion-transformadora-en-la-cumbre-regional-unesco-america-latina-y-el-caribe-como-territorio-de-paz/",
+      "language": "es",
+      "translations": {
+        "en": {
+          "title": "Education for peace presentation in Santo Domingo",
+          "summary": "Ishii spoke at the UNESCO regional meeting in Santo Domingo, Dominican Republic, sharing educational experiences from José C. Paz in a session on transformative education."
+        }
+      }
+    },
+    {
+      "id": "act-0649f7bc90bf2477548b",
+      "title": "Designación en la Red de Ciudades del Aprendizaje de Latinoamérica",
+      "summary": "La Municipalidad informó la designación de Mario Ishii como vicepresidente de Ciudades del Aprendizaje de UNESCO para Latinoamérica, durante el foro realizado en La Paz, México.",
+      "date": "2025-11-06T15:00:00.000Z",
+      "category": "educacion",
+      "topics": [
+        "educacion",
+        "internacional"
+      ],
+      "stage": "realizado",
+      "source": "Municipalidad de José C. Paz",
+      "url": "https://josecpaz.gob.ar/mario-ishii-designado-vicepresidente-de-ciudades-del-aprendizaje-de-unescoun-reconocimiento-mundial-a-la-gestion-educativa-de-jose-c-paz/",
+      "language": "es",
+      "translations": {
+        "en": {
+          "title": "Appointment to the Latin American Learning Cities Network",
+          "summary": "The municipality reported Mario Ishii’s appointment as vice president of UNESCO Learning Cities for Latin America during the forum held in La Paz, Mexico."
+        }
+      }
+    },
+    {
+      "id": "act-b54fae253791bf57027a",
+      "title": "Inauguración del Polideportivo Municipal de Alto Rendimiento",
+      "summary": "Mario Ishii inauguró el Polideportivo Municipal de Alto Rendimiento de José C. Paz, un complejo destinado al entrenamiento y desarrollo de distintas disciplinas deportivas.",
+      "date": "2025-08-22T15:00:00.000Z",
+      "category": "infraestructura",
+      "topics": [
+        "infraestructura"
+      ],
+      "stage": "realizado",
+      "source": "Municipalidad de José C. Paz",
+      "url": "https://josecpaz.gob.ar/mario-ishii-inauguro-el-polideportivo-municipal-de-alto-rendimiento-en-jose-c-paz/",
+      "language": "es",
+      "translations": {
+        "en": {
+          "title": "Municipal high-performance sports centre opens",
+          "summary": "Mario Ishii opened the Municipal High-Performance Sports Centre in José C. Paz, a complex intended for training and the development of different sports."
+        }
+      }
+    },
+    {
+      "id": "act-be70449ae04f20324dd4",
+      "title": "Apertura del período legislativo municipal de 2025",
+      "summary": "Ishii encabezó la apertura de las sesiones ordinarias del Concejo Deliberante de José C. Paz. Presentó los lineamientos y las prioridades de gestión para ese año.",
+      "date": "2025-03-06T15:00:00.000Z",
+      "category": "legislativa",
+      "topics": [
+        "legislativa",
+        "institucional"
+      ],
+      "stage": "realizado",
+      "source": "Municipalidad de José C. Paz",
+      "url": "https://josecpaz.gob.ar/mario-ishii-encabezo-la-30-apertura-de-sesiones-ordinarias-en-jose-c-paz/",
+      "language": "es",
+      "translations": {
+        "en": {
+          "title": "Opening of the 2025 municipal legislative session",
+          "summary": "Ishii led the opening of ordinary sessions of the José C. Paz municipal council and presented the administration’s priorities for that year."
+        }
+      }
+    },
+    {
+      "id": "act-5ebda3bbacb93aa16770",
+      "title": "Apertura de la temporada 2025 de la colonia municipal",
+      "summary": "Mario Ishii encabezó la apertura de la colonia municipal “Por Muchas Más Caritas Felices”, con actividades de verano para niños, jóvenes, adultos mayores y personas de educación especial.",
+      "date": "2025-01-07T15:00:00.000Z",
+      "category": "programas",
+      "topics": [
+        "programas",
+        "educacion"
+      ],
+      "stage": "realizado",
+      "source": "Municipalidad de José C. Paz",
+      "url": "https://josecpaz.gob.ar/el-intendente-mario-ishii-inauguro-la-temporada-de-la-colonia-municipalen-jose-c-paz/",
+      "language": "es",
+      "translations": {
+        "en": {
+          "title": "Municipal summer recreation programme opens for 2025",
+          "summary": "Mario Ishii opened the municipal Por Muchas Más Caritas Felices summer programme, with activities for children, young people, older adults and participants from special education."
+        }
+      }
+    },
+    {
+      "id": "act-b42fe8afea0b267d0013",
+      "title": "Encuentro con la delegación oficial de Hubei",
+      "summary": "Ishii recibió a representantes del Congreso Popular de la provincia china de Hubei. La visita incluyó un intercambio sobre cooperación y recorridas por obras y espacios educativos de José C. Paz.",
+      "date": "2024-08-29T15:00:00.000Z",
+      "category": "internacional",
+      "topics": [
+        "internacional",
+        "educacion",
+        "institucional"
+      ],
+      "stage": "realizado",
+      "source": "Municipalidad de José C. Paz",
+      "url": "https://josecpaz.gob.ar/el-intendente-mario-ishii-recibio-comitiva-oficial-de-la-provincia-de-hubei-republica-popular-china/",
+      "language": "es",
+      "translations": {
+        "en": {
+          "title": "Meeting with the official Hubei delegation",
+          "summary": "Ishii received representatives of the People’s Congress of China’s Hubei province. The visit included discussions on cooperation and tours of educational facilities and works in José C. Paz."
+        }
+      }
+    },
+    {
+      "id": "act-f04bf3517744f42b87fc",
+      "title": "Acuerdos de cooperación y hermanamiento en China",
+      "summary": "La Municipalidad informó la firma de acuerdos durante la visita de Ishii a China, entre ellos un hermanamiento con Dandong y un convenio académico con la Universidad de Industria Ligera de Wuhan.",
+      "date": "2024-08-23T15:00:00.000Z",
+      "category": "internacional",
+      "topics": [
+        "internacional",
+        "educacion"
+      ],
+      "stage": "realizado",
+      "source": "Municipalidad de José C. Paz",
+      "url": "https://josecpaz.gob.ar/el-intendente-mario-ishii-mantuvo-importantes-reuniones-en-la-republica-popular-china-firmo-acuerdos-de-cooperacion-para-el-desarrollo-tecnologico-de-jose-c-paz/",
+      "language": "es",
+      "translations": {
+        "en": {
+          "title": "Cooperation and twinning agreements in China",
+          "summary": "The municipality reported agreements signed during Ishii’s visit to China, including twinning with Dandong and an academic agreement with Wuhan Polytechnic University."
+        }
+      }
+    },
+    {
+      "id": "act-30781ad9470752293741",
+      "title": "Visita de la Universidad Politécnica de Wuhan",
+      "summary": "Mario Ishii recibió a una comitiva de la Universidad Politécnica de Wuhan, China, en una visita institucional vinculada con los intercambios educativos y los espacios universitarios de José C. Paz.",
+      "date": "2024-06-29T15:00:00.000Z",
+      "category": "educacion",
+      "topics": [
+        "educacion",
+        "internacional",
+        "institucional"
+      ],
+      "stage": "realizado",
+      "source": "Municipalidad de José C. Paz",
+      "url": "https://josecpaz.gob.ar/el-intendente-mario-ishii-recibio-importante-comitiva-de-la-universidad-politecnica-de-wuhan-republica-popular-de-china/",
+      "language": "es",
+      "translations": {
+        "en": {
+          "title": "Visit by Wuhan Polytechnic University",
+          "summary": "Mario Ishii received a delegation from Wuhan Polytechnic University, China, on an institutional visit linked to educational exchanges and university facilities in José C. Paz."
+        }
+      }
+    },
+    {
+      "id": "act-e4320519f5d0be64d661",
+      "title": "Acuerdo de reciprocidad con Ciudad del Este",
+      "summary": "Ishii recibió al intendente Miguel Prieto y a una comitiva de Ciudad del Este, Paraguay. Las autoridades firmaron un acuerdo de reciprocidad y amistad y recorrieron espacios educativos y obras municipales.",
+      "date": "2024-03-27T15:00:00.000Z",
+      "category": "internacional",
+      "topics": [
+        "internacional",
+        "institucional"
+      ],
+      "stage": "realizado",
+      "source": "Municipalidad de José C. Paz",
+      "url": "https://josecpaz.gob.ar/el-intendente-mario-ishii-afianza-lazos-de-cooperacion-con-ciudad-del-este-de-la-republica-del-paraguay/",
+      "language": "es",
+      "translations": {
+        "en": {
+          "title": "Reciprocity agreement with Ciudad del Este",
+          "summary": "Ishii received Mayor Miguel Prieto and a delegation from Ciudad del Este, Paraguay. The authorities signed a reciprocity and friendship agreement and toured educational facilities and municipal works."
+        }
+      }
+    },
+    {
+      "id": "act-db59e4a25a000c19ca4f",
+      "title": "Encuentro con el director de Scholas Occurrentes",
+      "summary": "Mario Ishii recibió a José María del Corral, director de Scholas Occurrentes, movimiento educativo internacional del Vaticano. Dialogaron sobre educación y acordaron impulsar una sede de Scholas en José C. Paz.",
+      "date": "2024-01-13T15:00:00.000Z",
+      "category": "educacion",
+      "topics": [
+        "educacion",
+        "internacional",
+        "institucional"
+      ],
+      "stage": "realizado",
+      "source": "Municipalidad de José C. Paz",
+      "url": "https://josecpaz.gob.ar/mario-ishii-recibio-al-director-mundial-de-scholas-ocurrentes-del-vaticanojose-maria-del-corral/",
+      "language": "es",
+      "translations": {
+        "en": {
+          "title": "Meeting with the director of Scholas Occurrentes",
+          "summary": "Mario Ishii met José María del Corral, director of the Vatican’s international educational movement Scholas Occurrentes. They discussed education and agreed to promote a Scholas centre in José C. Paz."
+        }
+      }
+    },
+    {
+      "id": "act-f6903b6cbbe3e343f1c3",
+      "title": "Puesta en funcionamiento de una Unidad de Gestión SUBE",
+      "summary": "La Municipalidad informó la apertura de una Unidad de Gestión SUBE en José C. Paz, durante la gestión de Mario Ishii, para realizar trámites de registro, tarifa social y otras consultas del sistema de transporte.",
+      "date": "2024-01-10T15:00:00.000Z",
+      "category": "programas",
+      "topics": [
+        "programas"
+      ],
+      "stage": "realizado",
+      "source": "Municipalidad de José C. Paz",
+      "url": "https://josecpaz.gob.ar/en-jose-c-paz-comenzo-a-funcionar-la-unidad-de-gestion-s-u-b-e/",
+      "language": "es",
+      "translations": {
+        "en": {
+          "title": "SUBE service centre begins operating",
+          "summary": "The municipality reported the opening of a SUBE service centre in José C. Paz during Mario Ishii’s administration, providing card registration, social fare procedures and other transport-card services."
+        }
+      }
+    },
+    {
+      "id": "act-0f8cae22f8a7408ca8cc",
+      "title": "Intercambio médico con el Hospital Mútua de Terrassa",
+      "summary": "Ishii encabezó una presentación del sistema HAIFU del Hospital Oncológico de José C. Paz, en comunicación directa con el centro HIFU del Hospital Universitario Mútua de Terrassa, en Barcelona, España.",
+      "date": "2023-04-25T15:00:00.000Z",
+      "category": "salud",
+      "topics": [
+        "salud",
+        "internacional",
+        "educacion"
+      ],
+      "stage": "realizado",
+      "source": "Municipalidad de José C. Paz",
+      "url": "https://josecpaz.gob.ar/el-intendente-ishii-encabezo-la-charla-del-sistema-haifu-del-hospital-oncologico-jose-c-paz-en-comunicacion-directa-con-hospital-de-espana/",
+      "language": "es",
+      "translations": {
+        "en": {
+          "title": "Medical exchange with Mútua de Terrassa Hospital",
+          "summary": "Ishii led a presentation of the José C. Paz Oncology Hospital’s HAIFU system in direct communication with the HIFU centre at Mútua de Terrassa University Hospital in Barcelona, Spain."
+        }
+      }
+    },
+    {
+      "id": "act-446d1e494dc5bf2942bd",
+      "title": "Inicio del ciclo lectivo 2023 del programa FinEs 2",
+      "summary": "Mario Ishii y autoridades educativas realizaron la apertura del ciclo lectivo del programa FinEs 2 en José C. Paz, destinado a la finalización de estudios secundarios.",
+      "date": "2023-03-21T15:00:00.000Z",
+      "category": "educacion",
+      "topics": [
+        "educacion",
+        "programas"
+      ],
+      "stage": "realizado",
+      "source": "Municipalidad de José C. Paz",
+      "url": "https://josecpaz.gob.ar/el-intendente-mario-ishii-inauguro-el-ciclo-lectivo-del-programa-finalizacion-de-estudios-en-jose-c-paz/",
+      "language": "es",
+      "translations": {
+        "en": {
+          "title": "FinEs 2 programme starts its 2023 academic year",
+          "summary": "Mario Ishii and educational authorities opened the academic year of the FinEs 2 programme in José C. Paz, which supports completion of secondary education."
+        }
+      }
+    },
+    {
+      "id": "act-aae6cb79ac4b809b876c",
+      "title": "Inauguración de la Escuela Primaria N.º 41",
+      "summary": "Mario Ishii y el gobernador Axel Kicillof inauguraron la Escuela Primaria N.º 41 de José C. Paz, junto a autoridades provinciales, municipales y de la institución educativa.",
+      "date": "2022-12-06T15:00:00.000Z",
+      "category": "educacion",
+      "topics": [
+        "educacion",
+        "infraestructura"
+      ],
+      "stage": "realizado",
+      "source": "Municipalidad de José C. Paz",
+      "url": "https://josecpaz.gob.ar/el-intendente-ishii-con-el-gobernador-kicillof-inauguraron-la-escuela-deeducacion-primaria-n-41/",
+      "language": "es",
+      "translations": {
+        "en": {
+          "title": "Primary School No. 41 opens",
+          "summary": "Mario Ishii and Governor Axel Kicillof opened Primary School No. 41 in José C. Paz alongside provincial, municipal and school authorities."
+        }
+      }
+    },
+    {
+      "id": "act-523a0d61e01449162eec",
+      "title": "Inauguración de la Biblioteca José Alberto Mondoví",
+      "summary": "Ishii, Axel Kicillof y el rector Darío Kusinsky inauguraron el nuevo edificio de la biblioteca de la UNPAZ, construido con fondos y mano de obra municipales y abierto a la comunidad.",
+      "date": "2021-10-15T15:00:00.000Z",
+      "category": "educacion",
+      "topics": [
+        "educacion",
+        "infraestructura"
+      ],
+      "stage": "realizado",
+      "source": "Municipalidad de José C. Paz",
+      "url": "https://josecpaz.gob.ar/el-intendente-mario-ishii-inauguro-junto-a-kicillof-el-nuevo-edificio-de-biblioteca-de-la-unpaz/",
+      "language": "es",
+      "translations": {
+        "en": {
+          "title": "José Alberto Mondoví Library opens",
+          "summary": "Ishii, Axel Kicillof and Rector Darío Kusinsky opened UNPAZ’s new library building, constructed with municipal funding and labour and open to the community."
+        }
+      }
+    },
+    {
+      "id": "act-ee246a4dc512293646c1",
+      "title": "Apertura del centro para adultos mayores La Bella Estación",
+      "summary": "Mario Ishii inauguró el centro La Bella Estación, construido por la Constructora Municipal. El espacio incorporó áreas de rehabilitación, talleres, comedor y consultorios para adultos mayores.",
+      "date": "2021-10-12T15:00:00.000Z",
+      "category": "programas",
+      "topics": [
+        "programas",
+        "salud",
+        "infraestructura"
+      ],
+      "stage": "realizado",
+      "source": "Municipalidad de José C. Paz",
+      "url": "https://josecpaz.gob.ar/ishii-inauguro-el-centro-para-adultos-mayores-la-bella-estacion/",
+      "language": "es",
+      "translations": {
+        "en": {
+          "title": "La Bella Estación centre for older adults opens",
+          "summary": "Mario Ishii opened La Bella Estación, built by the municipal construction service. The centre included rehabilitation facilities, workshops, a dining area and consultation rooms for older adults."
+        }
+      }
+    },
+    {
+      "id": "act-550aab05aeaddb99d514",
+      "title": "Inauguración del octavo Hospital de Emergencias Médicas",
+      "summary": "La Municipalidad informó que Mario Ishii inauguró el octavo Hospital de Emergencias Médicas de José C. Paz, identificado como Unidad de Diagnóstico Precoz N.º 4.",
+      "date": "2018-02-15T15:00:00.000Z",
+      "category": "salud",
+      "topics": [
+        "salud",
+        "infraestructura"
+      ],
+      "stage": "realizado",
+      "source": "Municipalidad de José C. Paz",
+      "url": "https://josecpaz.gob.ar/inauguracion-de-un-nuevo-hospital-para-todos-realizado-con-nuestras-propias-manos/",
+      "language": "es",
+      "translations": {
+        "en": {
+          "title": "Eighth emergency hospital opens",
+          "summary": "The municipality reported that Mario Ishii opened José C. Paz’s eighth emergency hospital, identified as Early Diagnosis Unit No. 4."
+        }
+      }
+    },
+    {
+      "id": "act-3e22da07ec65df29bd7f",
+      "title": "Inauguración del Hospital Oncológico de José C. Paz",
+      "summary": "Mario Ishii inauguró el Hospital Oncológico municipal, equipado con tecnología HAIFU proveniente de China para tratamientos mediante ultrasonido focalizado.",
+      "date": "2017-11-09T15:00:00.000Z",
+      "category": "salud",
+      "topics": [
+        "salud",
+        "infraestructura",
+        "internacional"
+      ],
+      "stage": "realizado",
+      "source": "Municipalidad de José C. Paz",
+      "url": "https://josecpaz.gob.ar/sueno-cumplido-ishii-inauguro-el-hospital-oncologico-de-jose-c-paz/",
+      "language": "es",
+      "translations": {
+        "en": {
+          "title": "José C. Paz Oncology Hospital opens",
+          "summary": "Mario Ishii opened the municipal Oncology Hospital, equipped with HAIFU technology from China for focused-ultrasound treatments."
+        }
+      }
+    },
+    {
+      "id": "act-133e86e00f90a076c2ca",
+      "title": "Inauguración del Hospital Miguel Bulján",
+      "summary": "Ishii inauguró el Hospital de Emergencias Médicas Miguel Bulján, en el barrio Sol y Verde, con especialidades cardiovasculares y metabólicas y atención durante las 24 horas.",
+      "date": "2017-07-30T15:00:00.000Z",
+      "category": "salud",
+      "topics": [
+        "salud",
+        "infraestructura"
+      ],
+      "stage": "realizado",
+      "source": "Municipalidad de José C. Paz",
+      "url": "https://josecpaz.gob.ar/mario-ishii-inauguro-otro-hospital-en-jose-c-paz/",
+      "language": "es",
+      "translations": {
+        "en": {
+          "title": "Miguel Bulján Hospital opens",
+          "summary": "Ishii opened the Miguel Bulján emergency hospital in the Sol y Verde neighbourhood, with cardiovascular and metabolic specialties and round-the-clock care."
         }
       }
     }
