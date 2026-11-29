@@ -1,0 +1,95 @@
+name: Actividad institucional
+on:
+  schedule:
+    # 09:47 Argentina, after JCP's 08:00 capture. 12:47 fallback.
+    - cron: '47 12 * * *'
+    - cron: '47 15 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '*.js'
+      - '*.css'
+      - '*.html'
+      - 'content.js'
+      - 'assets/**'
+      - 'activity*.json'
+      - 'activity*.mjs'
+      - '.github/workflows/actividad.yml'
+concurrency:
+  group: ishii-public-activity
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  update:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    permissions:
+      contents: write
+      id-token: write
+    outputs:
+      publish: ${{ steps.change.outputs.publish }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: Validate source and editorial safeguards
+        run: |
+          node --check app.js
+          node --check activity.js
+          node --test activity.test.mjs
+      - name: Update from read-only JCP export
+        id: update
+        continue-on-error: true
+        run: node activity-pipeline.mjs
+      - name: Commit only validated public JSON
+        id: change
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if ! git diff --quiet -- activity.json; then
+            git add activity.json
+            git commit -m 'Actualizar actividad institucional verificada'
+            git push origin HEAD:main
+            echo 'publish=true' >> "$GITHUB_OUTPUT"
+          elif [ "$EVENT_NAME" != 'schedule' ]; then
+            echo 'publish=true' >> "$GITHUB_OUTPUT"
+          else
+            echo 'publish=false' >> "$GITHUB_OUTPUT"
+            # Public scheduled workflows otherwise deactivate after 60 inactive days.
+            # Empty maintenance commit keeps scheduling alive; no page is republished.
+            LAST_COMMIT=$(git log -1 --format=%ct)
+            if [ $(( $(date +%s) - LAST_COMMIT )) -gt 2419200 ]; then
+              git commit --allow-empty -m 'Mantener programación de actividad habilitada'
+              git push origin HEAD:main
+            fi
+          fi
+      - name: Stage public site only
+        if: steps.change.outputs.publish == 'true'
+        run: |
+          mkdir -p _site
+          cp index.html app.js content.js style.css activity.js activity.css activity.json contacto.vcf .nojekyll _site/
+          cp -R assets _site/assets
+      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa2 # v3.0.1
+        if: steps.change.outputs.publish == 'true'
+        with:
+          path: _site
+      - name: Report upstream failure after preserving the valid snapshot
+        if: steps.update.outcome == 'failure'
+        run: exit 1
+  deploy:
+    needs: update
+    if: ${{ always() && needs.update.outputs.publish == 'true' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy without changing the QR URL
+        id: deployment
+        uses: actions/deploy-pages@decdde0ac072f6dda7c32aaa0ba791f6a8c3cdda # v4.0.5
