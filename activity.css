@@ -32,3 +32,5 @@
  .activity-entry,.activity-with-image{display:flex;flex-direction:column;gap:0}.activity-entry-date{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;padding:0;margin-bottom:.65rem;font-size:.95rem}.activity-entry-date span{margin:0;font-size:.9rem}.activity-category{font-size:.95rem}.activity-entry-body h2,.activity-entry-body h3{font-size:1.4rem;line-height:1.2}.activity-summary{font-size:1.075rem;line-height:1.5}.activity-source{font-size:.925rem}.activity-list>li+li{margin-top:1.5rem;padding-top:1.5rem}.activity-history{margin-top:.7rem}.activity-entry figure{margin:0 0 .8rem;width:100%}.activity-filter{margin:1.3rem 0;align-items:baseline}.activity-filter select{min-width:0}.quick-actions .activity-shortcut{font-size:.95rem;padding:.5rem .1rem;justify-content:center;min-width:0}
 }
 @media(prefers-reduced-motion:no-preference){.activity-entry a{transition:color .15s}.activity-entry a:hover{color:#147397}}
+
+.management-group+.management-group{margin-top:2.5rem}
