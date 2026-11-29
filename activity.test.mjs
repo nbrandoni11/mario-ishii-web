@@ -49,3 +49,43 @@ test('publisher preserves exact snapshot after upstream retries fail',async()=>{
 test('publisher blocks private fields from an upstream response',async()=>{const {items}=await selectActivity([row()],controls(),now);const result=await pipelineCase(feed([]),feed([{...items[0],private_analysis:'MUST_NOT_PUBLISH'}]),controls());assert.equal(result.status,1);assert.equal(result.feed.items.length,0);assert.ok(!JSON.stringify(result.feed).includes('MUST_NOT_PUBLISH'))});
 test('publisher applies an editorial withdrawal even during source failure',async()=>{const {items}=await selectActivity([row()],controls(),now);const c={...controls(),excludedIds:[items[0].id]},result=await pipelineCase(feed(items),feed([]),c,{fail:true});assert.equal(result.status,1);assert.equal(result.feed.items.length,0)});
 test('paused publisher makes no upstream requests',async()=>{const {items}=await selectActivity([row()],controls(),now);const result=await pipelineCase(feed(items),feed([]),{...controls(),paused:true},{paused:true});assert.equal(result.status,0);assert.deepEqual(result.feed,feed(items))});
+
+import {topicsFor,applyControls} from './activity-rules.mjs';
+import vm from 'node:vm';
+const browserContext={window:{},Intl,URL,AbortSignal};vm.runInNewContext(await readFile(new URL('activity.js',import.meta.url),'utf8'),browserContext);
+const filterItems=browserContext.window.InstitutionalActivity.filterItems;
+test('international health and education events match both topics',()=>{
+ assert.deepEqual(topicsFor('Programa de salud con el grupo hospitalario HE de China','salud'),['salud','programas','internacional']);
+ assert.ok(topicsFor('Reelección en la Red de Ciudades del Aprendizaje de Latinoamérica','educacion').includes('internacional'));
+ assert.ok(!topicsFor('Festival local de la ciudad del aprendizaje UNESCO en el Polo Universitario Internacional','educacion').includes('internacional'));
+});
+test('topic overrides can remove a mistaken secondary classification',async()=>{
+ const {items}=await selectActivity([row()],controls(),now),c=controls();
+ const item={...items[0],topics:['educacion','internacional']};c.overrides[item.id]={topics:['educacion']};
+ assert.deepEqual(applyControls([item],c)[0].topics,['educacion']);
+ assert.throws(()=>validateFeed(feed([{...item,topics:['educacion','private_topic']}])));
+ assert.throws(()=>validateFeed(feed([{...item,topics:['internacional']}])));
+});
+test('historic entries survive daily merges and can be withdrawn',async()=>{
+ const current=(await selectActivity([row()],controls(),now)).items[0];
+ const old={...current,id:await publicId('https://josecpaz.gob.ar/hospital-2017/'),url:'https://josecpaz.gob.ar/hospital-2017/',date:'2017-11-09T15:00:00Z',title:'Inauguración del Hospital Oncológico',summary:'Mario Ishii inauguró el Hospital Oncológico de José C. Paz.',category:'salud',topics:['salud']};
+ const previous=feed([old]),merged=mergeFeed(previous,feed([current]),controls(),now);
+ assert.equal(merged.items.length,2);assert.equal(merged.items[1].date,old.date);
+ assert.equal(mergeFeed(merged,feed([]),{...controls(),excludedIds:[old.id]},now).items.length,1);
+ assert.equal(mergeFeed(previous,feed([]),controls(),now).items[0].id,old.id);
+});
+test('combined browser filters use secondary topics and Argentine calendar years',()=>{
+ const items=[{id:'a',category:'salud',topics:['salud','internacional'],date:'2025-06-10T15:00:00Z'},{id:'b',category:'educacion',date:'2026-01-01T01:00:00Z'},{id:'c',category:'educacion',date:'2026-11-01T15:00:00Z'}];
+ assert.deepEqual(Array.from(filterItems(items,'internacional','2025'),i=>i.id),['a']);
+ assert.deepEqual(Array.from(filterItems(items,'educacion','2025'),i=>i.id),['b']);
+ assert.equal(filterItems(items,'internacional','2026').length,0);
+ assert.equal(filterItems(items).length,3);
+});
+test('complete historical feed is valid, bilingual, sorted and free of duplicate events',async()=>{
+ const f=validateFeed(JSON.parse(await readFile(new URL('activity.json',import.meta.url),'utf8')));
+ assert.ok(f.items.length>=30);assert.ok(f.items.some(i=>i.date.startsWith('2017')));
+ const historical=f.items.filter(i=>Date.parse(i.date)<Date.parse('2026-01-01'));
+ for(const i of historical){assert.ok(i.translations.en.title);assert.ok(i.translations.en.summary);}
+ for(let i=1;i<f.items.length;i++)assert.ok(Date.parse(f.items[i-1].date)>=Date.parse(f.items[i].date));
+ for(let a=0;a<f.items.length;a++)for(let b=a+1;b<f.items.length;b++)assert.ok(!sameEvent(f.items[a],f.items[b]),'duplicate '+f.items[a].title);
+});
