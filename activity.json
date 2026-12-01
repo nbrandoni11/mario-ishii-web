@@ -1,7 +1,35 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T23:00:09.351Z",
+  "updatedAt": "2026-12-01T03:12:11.668Z",
   "items": [
+    {
+      "id": "act-14444ddbfdce21a81014",
+      "title": "MARIO ISHII POSICIONÓ LA POLÍTICA EDUCATIVA DE JOSÉ C. PAZ EN EL FORO ECONÓMICO INTERNACIONAL DE REPÚBLICA DOMINICANA",
+      "summary": "MARIO ISHII POSICIONÓ LA POLÍTICA EDUCATIVA DE JOSÉ C. PAZ EN EL FORO ECONÓMICO INTERNACIONAL DE REPÚBLICA DOMINICANA",
+      "date": "2026-11-29T12:43:12.000Z",
+      "category": "internacional",
+      "stage": "realizado",
+      "source": "Municipalidad de José C. Paz",
+      "url": "https://josecpaz.gob.ar/mario-ishii-posiciono-la-politica-educativa-de-jose-c-paz-en-el-foro-economico-internacional-de-republica-dominicana/",
+      "language": "es",
+      "topics": [
+        "internacional"
+      ]
+    },
+    {
+      "id": "act-3619b2c92e821b9431a9",
+      "title": "José C. Paz: 154 familias firmaron las escrituras de sus viviendas",
+      "summary": "La jornada de regularización dominial se realizó en el Teatro Municipal. El acto fue encabezado por la intendenta interina, Lorena Espina, y el secretario de Gobierno, Juan Pablo Mansilla. Un total de 154 familias…",
+      "date": "2026-11-29T04:13:05.000Z",
+      "category": "infraestructura",
+      "stage": "realizado",
+      "source": "Agencia Comunas",
+      "url": "https://agenciacomunas.com.ar/jose-c-paz-154-familias-firmaron-las-escrituras-de-sus-viviendas/",
+      "language": "es",
+      "topics": [
+        "infraestructura"
+      ]
+    },
     {
       "id": "act-f218bcb416cb30388327",
       "title": "Apertura del cuarto Centro de la Niñez y Primera Infancia",
@@ -20,26 +48,6 @@
       },
       "topics": [
         "educacion"
-      ]
-    },
-    {
-      "id": "act-d86e01b0ba7ced1c0ed9",
-      "title": "Firma de escrituras para 154 familias de José C. Paz",
-      "summary": "En el Teatro Municipal se realizó una jornada de regularización dominial. Mario Ishii se acercó para acompañar a las familias que firmaron las escrituras de sus hogares.",
-      "date": "2026-11-22T20:02:45.000Z",
-      "category": "infraestructura",
-      "stage": "realizado",
-      "source": "Informe Norte",
-      "url": "https://informenorte.com.ar/con-la-firma-de-154-escrituras-vecinos-de-jose-c-paz-ya-tienen-la-seguridad-de-sus-viviendas/",
-      "language": "es",
-      "translations": {
-        "en": {
-          "title": "Property deeds signed by 154 families in José C. Paz",
-          "summary": "Families signed deeds for their homes at the Municipal Theatre. Mario Ishii visited the venue to accompany the families taking part."
-        }
-      },
-      "topics": [
-        "infraestructura"
       ]
     },
     {
