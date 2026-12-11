@@ -1,7 +1,21 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T15:19:39.755Z",
+  "updatedAt": "2026-12-11T06:11:16.450Z",
   "items": [
+    {
+      "id": "act-cd3afcd2eba8ec7db2c0",
+      "title": "Mario Ishii se reunió con iglesias evangélicas de José C. Paz, pensando en los sectores más vulnerables -",
+      "summary": "El Vicepresidente 1° de la Cámara de Senadores bonaerenses, Dr. Mario Ishii, encabezó una importante reunión con pastores y referentes de las Iglesias Evangélicas locales en las instalaciones del Polo Universitario Internacional. La jornada…",
+      "date": "2026-12-09T03:04:23.000Z",
+      "category": "educacion",
+      "stage": "realizado",
+      "source": "Informe Norte",
+      "url": "https://informenorte.com.ar/mario-ishii-se-reunio-con-iglesias-evangelicas-de-jose-c-paz-pensando-en-los-sectores-mas-vulnerables/",
+      "language": "es",
+      "topics": [
+        "educacion"
+      ]
+    },
     {
       "id": "act-f664c54f5d0bf4a7e44e",
       "title": "EN JOSÉ C. PAZ SE SIGUE APOSTANDO POR LA EDUCACIÓN: MARIO ISHII PRESENTE EN LA ENTREGA DE PANTALLAS INTERACTIVAS Y NETBOOKS PARA ESCUELAS SECUNDARIAS",
