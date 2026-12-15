@@ -1,7 +1,35 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T06:11:16.450Z",
+  "updatedAt": "2026-12-15T10:20:30.446Z",
   "items": [
+    {
+      "id": "act-5793bef423dd68e5859e",
+      "title": "Salud pública e inclusión en José C. Paz: entregaron 5.000 anteojos y 2.000 prótesis bucales gratuitas -",
+      "summary": "En una jornada marcada por el fuerte compromiso con el bienestar comunitario, el municipio de José C. Paz llevó adelante una nueva y masiva distribución de insumos médicos esenciales para sus habitantes. El senador…",
+      "date": "2026-12-14T01:09:53.000Z",
+      "category": "salud",
+      "stage": "realizado",
+      "source": "Informe Norte",
+      "url": "https://informenorte.com.ar/salud-publica-e-inclusion-en-jose-c-paz-entregaron-5-000-anteojos-y-2-000-protesis-bucales-gratuitas/",
+      "language": "es",
+      "topics": [
+        "salud"
+      ]
+    },
+    {
+      "id": "act-4b9eaa893484ae39aae8",
+      "title": "José C. Paz entregó 219 certificados a egresados del Centro de Emergentes Sociales",
+      "summary": "El senador provincial e intendente en uso de licencia de José C. Paz, Mario Ishii, encabezó este sábado el acto de entrega de 219 certificados a vecinos que finalizaron sus trayectos formativos en el…",
+      "date": "2026-12-13T14:50:02.000Z",
+      "category": "educacion",
+      "stage": "realizado",
+      "source": "Zona Norte Diario",
+      "url": "https://www.zonanortediario.com.ar/13/12/2026/jose-c-paz-entrego-219-certificados-a-egresados-del-centro-de-emergentes-sociales/",
+      "language": "es",
+      "topics": [
+        "educacion"
+      ]
+    },
     {
       "id": "act-cd3afcd2eba8ec7db2c0",
       "title": "Mario Ishii se reunió con iglesias evangélicas de José C. Paz, pensando en los sectores más vulnerables -",
